@@ -1,73 +1,55 @@
-# Welcome to your Lovable project
+#  Jawazak — The Electronic Passport for Lebanon
 
-## Project info
+##  Overview
+**Jawazak** is a digital passport platform designed to modernize and simplify the process of issuing, managing, and renewing Lebanese passports.  
+It provides citizens with a **secure, user-friendly, and accessible** interface to access government passport services online — reducing paperwork, queues, and processing time while increasing transparency and trust.  
 
-**URL**: https://lovable.dev/projects/a4dfa1b5-56dc-4b5e-8c49-cc4e95f2072c
+This repository contains the **frontend code** for the Jawazak web application, built using modern web technologies for performance, accessibility, and scalability.  
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## 🚀 Tech Stack
+Jawazak’s frontend is powered by:  
+- ⚡ **Vite** — ultra-fast development environment  
+- ⚛️ **React** — modular and component-based UI  
+- 🎨 **Tailwind CSS** — utility-first styling framework  
+- 💎 **shadcn/ui** — accessible and elegant prebuilt components  
+- 🧠 **TypeScript** — for strong typing and maintainable code  
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/a4dfa1b5-56dc-4b5e-8c49-cc4e95f2072c) and start prompting.
+## 💻 Project Setup
 
-Changes made via Lovable will be committed automatically to this repo.
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/YOUR_USERNAME/jawazak.git
+cd jawazak
+nstall dependencies
 
-**Use your preferred IDE**
+Make sure you have Node.js and npm installed.
+Then run:
+npm install
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+3️⃣ Start the development server
 npm run dev
-```
 
-**Edit a file directly in GitHub**
+Then open your browser and navigate to:
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+http://localhost:5173/
+About Jawazak
 
-**Use GitHub Codespaces**
+Jawazak is Lebanon’s first digital passport initiative, aiming to bring passport services online with:
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Secure login and authentication
 
-## What technologies are used for this project?
+Digital application and document upload
 
-This project is built with:
+Real-time status tracking
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Appointment scheduling
 
-## How can I deploy this project?
+Multilingual support (Arabic 🇱🇧 & English 🇺🇸)
 
-Simply open [Lovable](https://lovable.dev/projects/a4dfa1b5-56dc-4b5e-8c49-cc4e95f2072c) and click on Share -> Publish.
+Integration-ready backend for e-government systems
 
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+This project supports Lebanon’s digital transformation vision and promotes transparent, accessible, and efficient government services.
